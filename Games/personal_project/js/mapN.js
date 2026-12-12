@@ -188,8 +188,8 @@ async function getPokemon(num) {
 
 setInterval(getPosition, 10000);
 addPokemon();
-setInterval(addPokemon, 10000);
-setInterval(removePokemons, 9900)
+setInterval(addPokemon, 60000);
+setInterval(removePokemons, 59000)
 // setInterval(showPokemon, 10000);
 // Haalt je locatie op en geeft locatie een icon
 function getPosition() {
