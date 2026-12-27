@@ -17,6 +17,11 @@ window.onload = async function() {
     
     // Check of locatie navigator werkt (dat je locatie opgevraagd mag worden)
 }
+var baseLayers = {
+    "OpenTopoMap": OpenTopoMap,
+    "OpenStreetMap": baseMaps
+
+};
 L.control.layers(baseLayers).addTo(map);
 
 function geoFindMe() {
