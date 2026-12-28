@@ -145,7 +145,8 @@ function geoFindMe() {
   function success(position) {
     const latitude = position.coords.latitude;
     const longitude = position.coords.longitude;
-
+    console.log(latitude);
+    console.log(longitude);
     status.textContent = "";
     lat.textContent = latitude;
     lon.textContent = longitude;
