@@ -12,6 +12,7 @@ var baseMaps = L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',
 baseMaps.addTo(map);
 window.onload = async function() {
     geoFindMe();
+    getPosition();
     
     
     

@@ -29,7 +29,7 @@
     <a href="/Games/personal_project/menu">Terug naar menu</a>
 </header>
 
-    <header class="header">
+    <div class="header">
         <h1>Locate yourself</h1>
         <h2 id="test-object" style="display: none;">{{test}}</h2>
         <h3 id="test-name" style="display: none;">{{test['name']}}</h3>
@@ -43,13 +43,13 @@
 <p id="latitude"></p>
 <p id="longitude"></p>
         <p id="pokemon-string" style="display: none;">{{test}}</p>
-    </header>  
-     
+    </div>  
+     <button id="find-me"><i class="fa-solid fa-location-dot"></i>
+</button>
     <div id="map">
     </div>
      <div class="folium-map" id="map_46a507b5404e625331900b04d853124d" ></div>  
-     <button id="find-me"><i class="fa-solid fa-location-dot"></i>
-</button>
+     
    <script src="js/location.js" type="module">      
 </script>
 </body>

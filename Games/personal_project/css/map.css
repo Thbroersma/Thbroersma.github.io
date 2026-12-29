@@ -49,8 +49,6 @@ input {
     border-radius: 10px;
 }
 #find-me {
-      position: absolute;
-      right: 5px;
-      bottom: 5px;
+      margin: 5vw;
 
 }
