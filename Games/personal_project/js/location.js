@@ -12,7 +12,7 @@ var baseMaps = L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',
 });
 baseMaps.addTo(map);
 window.onload = async function() {
-    this.getPosition();
+    getPosition();
     
     
     
@@ -25,7 +25,7 @@ var baseLayers = {
 };
 L.control.layers(baseLayers).addTo(map);
 
-document.querySelector("#find-me").addEventListener("click", this.getPosition());
+document.querySelector("#find-me").addEventListener("click", getPosition());
 // Functie voor het toevoegen van je eigen locatie icon
 var firstPokemon = getPokemon(3);
 console.log(firstPokemon);
