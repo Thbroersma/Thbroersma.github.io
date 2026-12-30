@@ -64,5 +64,5 @@ export function getPosition() {
     }
 }
 export function getPokemon(num) {
-    pokedex[num] = {"id": pokemons[num][ïd], "name": pokemons[num]["name"], "type": pokemons[num]["type"], "weaknesses": pokemons[num]["weaknesses"], "evolution": pokemons[num]["evolution"]}
+    pokedex[num] = {"id": pokemons[num]["id"], "name": pokemons[num]["name"], "type": pokemons[num]["type"], "weaknesses": pokemons[num]["weaknesses"], "evolution": pokemons[num]["evolution"]}
 } 

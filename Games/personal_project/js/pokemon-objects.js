@@ -37,8 +37,8 @@ export let pokemons = {
     6: {
         id: 6,
         name: "Charizard",
-        type: ["Fire"],
-        weaknesses: ["Water", "Rock", "Ground"],
+        type: ["Fire", "Flying"],
+        weaknesses: ["Water", "Electric", "Rock"],
         evolution: null
     },
     7: {
@@ -61,6 +61,26 @@ export let pokemons = {
         type: ["Water"],
         weaknesses: ["Grass", "Electric"],
         evolution: null
-    }
-   
+    },
+    10: {
+        id: 10,
+        name: "Caterpie",
+        type: ["Bug"],
+        weaknesses: ["Fire", "Flying", "Rock"],
+        evolution: 7
+    }   ,
+    11: {
+        id: 11,
+        name: "Metapod",
+        type: ["Bug"],
+        weaknesses: ["Fire", "Flying", "Rock"],
+        evolution: 10
+    },
+    12: {
+        id: 12,
+        name: "Caterpie",
+        type: ["Bug", "flying"],
+        weaknesses: ["Fire", "Flying", "Electric", "Rock", "Ice"],
+        evolution: 7
+    }  
 }
