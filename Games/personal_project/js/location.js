@@ -25,7 +25,7 @@ var baseLayers = {
 };
 L.control.layers(baseLayers).addTo(map);
 
-document.querySelector("#find-me").addEventListener("click", getPosition());
+document.querySelector("#find-me").addEventListener("click", getPosition);
 // Functie voor het toevoegen van je eigen locatie icon
 var firstPokemon = getPokemon(3);
 console.log(firstPokemon);
