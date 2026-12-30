@@ -1,61 +1,61 @@
-let pokemons = {
-    Bulbasaur: {
+export let pokemons = {
+    1: {
         id: 1,
         name: "Bulbasaur",
         type: ["Grass", "Poison"],
         weaknesses: ["Fire", "Flying", "Ice", "Psychic"],
         evolution: 16
     },
-    Ivysaur : {
+    2 : {
         id: 2,
         name: "Ivysaur ",
         type: ["Grass", "Poison"],
         weaknesses: ["Fire", "Flying", "Ice", "Psychic"],
         evolution: 32
     },
-    Bulbasaur: {
+    3: {
         id: 3,
         name: "Bulbasaur",
         type: ["Grass", "Poison"],
         weaknesses: ["Fire", "Flying", "Ice", "Psychic"],
         evolution: null
     },
-    Charmander: {
+    4: {
         id: 4,
         name: "Charmander",
         type: ["Fire"],
         weaknesses: ["Water", "Rock", "Ground"],
         evolution: 16
     },
-    Charmeleon: {
+    5: {
         id: 5,
         name: "Charmeleon",
         type: ["Fire"],
         weaknesses: ["Water", "Rock", "Ground"],
         evolution: 36
     },
-    Charizard: {
+    6: {
         id: 6,
         name: "Charizard",
         type: ["Fire"],
         weaknesses: ["Water", "Rock", "Ground"],
         evolution: null
     },
-    Squirtle: {
+    7: {
         id: 7,
         name: "Squirtle",
         type: ["Water"],
         weaknesses: ["Grass", "Electric"],
         evolution: 16
     },
-    Wartortle: {
+    8: {
         id: 8,
         name: "Wartortle",
         type: ["Water"],
         weaknesses: ["Grass", "Electric"],
         evolution: 36
     },
-    Blastoise: {
+    9: {
         id: 9,
         name: "Blastoise",
         type: ["Water"],
