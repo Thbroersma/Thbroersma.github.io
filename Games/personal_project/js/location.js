@@ -26,36 +26,6 @@ var baseLayers = {
 };
 L.control.layers(baseLayers).addTo(map);
 
-function geoFindMe() {
-  const status = document.querySelector("#status");
-  const mapLink = document.querySelector("#map-link");
-  const lat = document.querySelector("#latitude");
-  const lon = document.querySelector("#longitude");
-  mapLink.textContent = "";
-    console.log("Go Find Me")
-  function success(position) {
-    const latitude = position.coords.latitude;
-    const longitude = position.coords.longitude;
-
-    status.textContent = "";
-    lat.textContent = latitude;
-    lon.textContent = longitude;
-    lat.classList.add("background");
-    lon.classList.add("background");
-    console.log(latitude);
-    console.log(longitude);
-  }
-
-  function error() {
-    status.textContent = "Unable to retrieve your location";
-  }
-  if (!navigator.geolocation) {
-    status.textContent = "Geolocation is not supported by your browser";
-  } else {
-    navigator.geolocation.getCurrentPosition(success, error);
-  }
-}
-
 document.querySelector("#find-me").addEventListener("click", getPosition);
 // Functie voor het toevoegen van je eigen locatie icon
 function getPosition() {
