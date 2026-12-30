@@ -41,6 +41,8 @@ function geoFindMe() {
     lon.textContent = longitude;
     lat.classList.add("background");
     lon.classList.add("background");
+    console.log(latitude);
+    console.log(longitude);
   }
 
   function error() {
@@ -53,7 +55,7 @@ function geoFindMe() {
   }
 }
 
-document.querySelector("#find-me").addEventListener("click", geoFindMe);
+document.querySelector("#find-me").addEventListener("click", getPosition);
 // Functie voor het toevoegen van je eigen locatie icon
 function getPosition() {
     console.log("Get position")
@@ -74,6 +76,8 @@ function getPosition() {
         lon.textContent = longitude;
         lat.classList.add("background");
         lon.classList.add("background");
+        console.log(latitude);
+    console.log(longitude);
     }
     // Mocht er iets fout gaat met het ophalen van je locatie komt er 
     // De juister soort error 
